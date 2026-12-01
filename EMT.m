@@ -20,14 +20,6 @@ Drhoi = Dc;         % Cytosolic diffusion coefficient of Cdc42, [micrometer^2/s]
 beta_rho = 0.7;     % Active Rho dependent inhibition rate, [microM]
 alpha_rho=2.5;      % Rho dependent activation rate, [1/s]
 
-%% Parameters PAR
-k_on_P = 0.5;       % Par association rate or on-rate, [microM/s]
-k_off_P = 2;        % Par dissociation rate or off-rate, [1/s]
-Ptot = 1.6;         % Effective total of Par complex concentration, [microM]
-Dpc = 0.2;          % Membrane diffusion coefficient of Par complex, [micrometer^2/s]
-Dpun = 2;           % Cytosolic diffusion coefficient of unbound Par proteins, [micrometer^2/s]
-beta_PR = 2;        % Active Par complex dependent inhibition rate, [microM]
-beta_PS = 0.2;      % Par-complex dependent inhibition rate, [microM]
 
 %% Parameters Scrib
 k_on_S = 4;         % Scribble association rate or on-rate, [microM/s]
