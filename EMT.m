@@ -11,14 +11,7 @@ n = 3;              % Prepisana vrednost za testiranje izlaza iz modela
 % Kreiranje izmena koje idu na commit
 
 
-%% Parameters Rho
-Irho = 3.3;         % Rho activation rate, [microM/s]
-delta_Rho = 1;      % Decay rate of activated Rho, [1/s]
-Rhotot = 4;         % Total Rho concentration, [microM]
-Drhoa = Dm;         % Membrane diffusion coefficient of Rho, [micrometer^2/s]
-Drhoi = Dc;         % Cytosolic diffusion coefficient of Cdc42, [micrometer^2/s]
-beta_rho = 0.7;     % Active Rho dependent inhibition rate, [microM]
-alpha_rho=2.5;      % Rho dependent activation rate, [1/s]
+
 
 
 %% Parameters Scrib
