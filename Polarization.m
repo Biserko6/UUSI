@@ -22,6 +22,7 @@ Rtot = 2.4;         % Total Rac concentration, [microM]
 Dra = Dm;           % Membrane diffusion coefficient of Rac, [micrometer^2/s]
 Dri = Dc;           % Cytosolic diffusion coefficient of RAC, [micrometer^2/s]
 beta_R = 1.5;       % Active Rac dependent inhibition rate, [microM]  
+nova_promenljiva = 2;   % Dodavanje nove varijable
 
 %% Parameters Rho
 Irho = 3.3;         % Rho activation rate, [microM/s]
