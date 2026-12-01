@@ -8,6 +8,7 @@ Dc = 10;            % Cytosolic diffusion coefficient, [micrometer^2/s]
 n = 4;              % Hill coefficient of inhibition responses, [-]
 n = 3;              % Prepisana vrednost za testiranje izlaza iz modela
 % Dodavanje novih funkcionalnosti za merge
+% Kreiranje izmena koje idu na commit
 
 %% Parameters Cdc42
 Ic = 0.5;           % Cdc42 activation input rate, [microM/s]
