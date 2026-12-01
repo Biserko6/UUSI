@@ -15,9 +15,7 @@ if nargin < 3
     c3 = [0.8500,0.3250,0.0980];        % Red
 end
 
-if nargin < 4
-    n=25;
-end
+
 
 colorMatrix = zeros(2*n,3);
 
