@@ -4,7 +4,6 @@ function theta = RunSim(Par)
 % Common parameters
 Dm = 0.1;               % micro m^2 per s
 Dc = 10;                % micro m^2 per s
-n = 4;
      
 %% Parameters Cdc42
 Ic = Par(1);            % [microM/s]
