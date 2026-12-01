@@ -10,14 +10,6 @@ n = 3;              % Prepisana vrednost za testiranje izlaza iz modela
 % Dodavanje novih funkcionalnosti za merge
 % Kreiranje izmena koje idu na commit
 
-%% Parameters Cdc42
-Ic = 0.5;           % Cdc42 activation input rate, [microM/s]
-delta_C = 1;        % Decay rate of activated Cdc42, [1/s]
-Ctot = 4.4;         % Total Cdc42 concentration, [microM]
-Dca = Dm;           % Membrane diffusion coefficient of Cdc42, [micrometer^2/s]
-Dci = Dc;           % Cytosolic diffusion coefficient of Cdc42, [micrometer^2/s]
-alpha_C = 2.5;      % Cdc42 dependent activation rate, [1/s] 
- 
 
 %% Parameters Rho
 Irho = 3.3;         % Rho activation rate, [microM/s]
