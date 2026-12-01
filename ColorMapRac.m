@@ -9,6 +9,8 @@ function colorMatrix = ColorMapRac(c1,c2,c3,n)
 % from c1 to c2 and from c2 to c3). The total number of colors in
 % colorMatrix is 2*n-1. If no n is given, default value of 25 is used
 
+% Demonstriranje izmena
+
 if nargin < 3
     c1 = [239,237,245]/255;             % Blue
     c2 = [188,189,220]/255;             % White
