@@ -17,14 +17,7 @@ Ctot = 4.4;         % Total Cdc42 concentration, [microM]
 Dca = Dm;           % Membrane diffusion coefficient of Cdc42, [micrometer^2/s]
 Dci = Dc;           % Cytosolic diffusion coefficient of Cdc42, [micrometer^2/s]
 alpha_C = 2.5;      % Cdc42 dependent activation rate, [1/s] 
-
-%% Parameters Rac
-Ir = 0.5;           % Rac activation input rate, [microM/s]
-delta_R = 1;        % Decay rate of activated Rac, [1/s]
-Rtot = 2.4;         % Total Rac concentration, [microM]
-Dra = Dm;           % Membrane diffusion coefficient of Rac, [micrometer^2/s]
-Dri = Dc;           % Cytosolic diffusion coefficient of RAC, [micrometer^2/s]
-beta_R = 1.5;       % Active Rac dependent inhibition rate, [microM]   
+ 
 
 %% Parameters Rho
 Irho = 3.3;         % Rho activation rate, [microM/s]
